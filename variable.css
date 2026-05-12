@@ -1,0 +1,31 @@
+:root{
+    --primary-color:steelblue;
+    --secondary-color:blue;
+    --font-size: 20px;
+}
+h1{
+    color: var(--primary-color);
+}
+h5{
+    background-color: steelblue;
+}
+.box{
+    border: 2px solid steelblue;
+    width: calc(100% - 300px);
+}
+.box p{
+    color: var(--secondary-color);
+    font-size: var(--font-size);
+}
+.sidebar{
+    background-color: lightgrey;
+}
+.content{
+    background-color: lightskyblue;
+}
+.container{
+    display: grid;
+    gap: 20px;
+   grid-template-rows: 500px;
+    grid-template-columns: 200px calc(100% -200px -20px);
+}
